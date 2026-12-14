@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4911c6f51d930d640b8b76f4c7982b33, type: 3}
+  m_Name: PSX Theme
+  m_EditorClassIdentifier: OptionsKit.Runtime::OptionsKitTheme
+  font: {fileID: 0}
+  textMaterial: {fileID: 2100000, guid: 83066d4c24a86ba408874a3077bb74c2, type: 2}
+  uppercase: 1
+  letterSpacing: 2
+  textScale: 1.2
+  centerTitle: 0
+  backdrop: {r: 0, g: 0, b: 0, a: 0.35}
+  panel: {r: 0.17, g: 0.24, b: 0.6, a: 0.97}
+  panelBottom: {r: 0.04, g: 0.06, b: 0.2, a: 0.97}
+  border: {r: 0.82, g: 0.84, b: 0.92, a: 1}
+  text: {r: 0.95, g: 0.95, b: 0.95, a: 1}
+  textDim: {r: 0.58, g: 0.64, b: 0.84, a: 1}
+  selectedText: {r: 1, g: 0.86, b: 0.35, a: 1}
+  accent: {r: 1, g: 0.78, b: 0.3, a: 1}
+  highlight: {r: 1, g: 1, b: 1, a: 0.08}
+  track: {r: 0, g: 0, b: 0, a: 0.45}
+  knob: {r: 0.95, g: 0.95, b: 0.95, a: 1}
+  panelSize: {x: 1100, y: 780}
+  rowHeight: 64
+  radius: 0
+  borderWidth: 4
+  shadow: {r: 0, g: 0, b: 0, a: 0.6}
+  shadowOffset: {x: 12, y: -12}
+  shadowSoftness: 0
+  tilt: 0
+  cursor: 1
+  opening: 2
+  speed: 1
+  bounce: 0
+  wave: 0
+  stagger: 0.03
+  confetti: 0
+  pixelSize: 3
+  dither: 1
+  sounds: 2
+  soundVolume: 0.35
+  moveSound: {fileID: 0}
+  changeSound: {fileID: 0}
+  confirmSound: {fileID: 0}
+  backSound: {fileID: 0}

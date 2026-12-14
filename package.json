@@ -1,0 +1,27 @@
+{
+  "name": "com.maukii.optionskit",
+  "version": "0.1.0",
+  "displayName": "Options Kit",
+  "description": "An options menu for any game, opened with one line: volumes, display, controls with rebinding and your own settings, saved and applied at startup. Keyboard, gamepad and mouse all work, and a theme sets the look.",
+  "unity": "6000.0",
+  "author": {
+    "name": "maukii"
+  },
+  "keywords": [
+    "options",
+    "settings",
+    "menu",
+    "rebinding",
+    "ui"
+  ],
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Two styles to switch between with T: a PSX scene with the menu drawn at low resolution with dither, and a loud juicy one where the menu pops, bounces and throws confetti. Shows the values the game reads and has actions to rebind.",
+      "path": "Samples~/Demo"
+    }
+  ]
+}
